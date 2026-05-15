@@ -1,8 +1,8 @@
 function formatName(firstName, lastName) {
-  let formated = `${lastName.trim().toUpperCase()} ${firstName
-    .trim()
-    .charAt(0)
-    .toUpperCase()}${firstName.trim().slice(1)}`;
+  let formated = `${lastName.trim().toUpperCase()}${firstName.replace(
+    "e",
+    "E",
+  )}`;
 
   return formated;
 }
